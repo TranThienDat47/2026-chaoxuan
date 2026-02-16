@@ -24,3 +24,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.container-bg {
+  margin-top: 219px;
+}
+
+.container-sub-title {
+  background-color: #ae130e;
+  border-radius: 8686px;
+  opacity: 1;
+}

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { BackgroundMusic } from '@/components/BackgroundMusic';
+import { FallingBlossoms } from '@/components/FallingBlossoms';
+import { ActiveUsers } from '@/components/ActiveUsers';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,6 +30,15 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <BackgroundMusic />
+        <FallingBlossoms />
+        <ActiveUsers />
+        
+        {/* Creator Footer */}
+        <div className="fixed bottom-2 left-1/2 -translate-x-1/2 z-50 text-white/50 text-[10px] md:text-sm font-light pointer-events-none select-none tracking-wider">
+          Created by TranThienDat
+        </div>
+        
         {children}
       </body>
     </html>
